@@ -1,1 +1,4 @@
 node_modules/
+
+# third-party skill, vendored/updated independently
+skills/anatomy/
