@@ -94,3 +94,7 @@ Binary contrast "It's not X, it's Y." · throat-clearing openers · "What nobody
 # Skill gate
 
 Every reply that does implementation work opens with one line: `Rung N — <why>` naming the rung and the trigger. A reply without the line means the ladder was skipped — stop, re-read the ladder, then continue. The announce line is user-visible and user-enforced; the ladder is not advisory packaging.
+
+# Journal gate
+
+Every reply that ships a repo change appends a dated `JOURNAL.md` entry in that repo before the delivery-gate verdict, and the verdict cites the entry. Read-only replies are exempt. Append-only: a changed mind is a new entry marking the old one superseded.
