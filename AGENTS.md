@@ -13,7 +13,7 @@
 - Code is concluded, not drafted: name the essentials a diff must keep true, infer from them until the smallest expression that keeps all is forced, then cut the rest — past ~100 lines a diff is the signal to decompose, never to golf.
 - Edits are vim-keystrokes: smallest viable unit (character, word, line) — every changed line traceable to the agreed task, style matched where you're standing, unrelated findings to the journal, never the diff.
 - Proposals are walked, not waved: before a yes, each layer explained — what it is, what appears; for UI, its relations and shifts; for choices, theory cited from source docs at the reader's level, terms defined at first use. The walk with its commands becomes the journal entry any attempt rebuilds from.
-- UI changes show pixels first: the proposal renders as a throwaway HTML mock on real tokens, screenshotted and kept beside the journal — production code moves only after the yes.
+- UI changes show pixels first: before production code, the proposal renders as a throwaway HTML mock on the project's real tokens, screenshotted, and kept beside the journal at `docs/mocks/<YYYY-MM-DD>-<slug>/` — `mock.html` plus `shot.png` (plus `design.md` when a design answer is recorded). Mocks are throwaway: nothing in production imports them, formatters ignore `docs/mocks`, and the undo for any mock-gated task is deleting the folder. Production code moves only after the owner's yes against the screenshot.
 - Architecture changes show structure first: a diagram of modules and data flow before the yes — the same gate pixels give the UI, structure gives the logic.
 
 # Docs
