@@ -17,7 +17,7 @@ sync_vendor() {
     git -C "$dest" pull --ff-only
   fi
   for sub in "$@"; do
-    for d in "$dest"/skills/$sub/*/; do
+    for d in "$dest"/$sub/*/; do
       [ -d "$d" ] || continue
       local skill target
       skill="$(basename "$d")"
@@ -40,6 +40,7 @@ sync_vendor() {
 }
 
 sync_vendor agent-skills  https://github.com/addyosmani/agent-skills skills
+sync_vendor expo-skills   https://github.com/expo/skills plugins/expo/skills
 sync_vendor mattpocock-skills https://github.com/mattpocock/skills engineering productivity
 
 if [ "${1:-}" = "--claude" ]; then

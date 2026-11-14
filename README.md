@@ -50,7 +50,11 @@ report drift, don't trust stale copies.
 ## Skills catalog
 
 `scripts/sync-skills.sh` clones or updates the vendor libraries
-(addyosmani/agent-skills, mattpocock/skills) and links every stable skill
-into `~/.agents/skills`; `--claude` mirrors the catalog into `~/.claude/skills`
-without touching Claude-owned dirs. `git pull && ./scripts/sync-skills.sh` is
-the full update.
+(addyosmani/agent-skills, mattpocock/skills, expo/skills) and links every
+stable skill into `~/.agents/skills`; `--claude` mirrors the catalog into
+`~/.claude/skills` without touching Claude-owned dirs. `git pull && ./scripts/sync-skills.sh`
+is the full update. OpenCode has no Expo plugin in a registry (plugin installs
+exist only for Claude/Codex), so expo/skills rides the vendored-git path here;
+the Expo MCP server (docs-on-demand, `npx expo install` via agent) is a
+separate, optional step documented at docs.expo.dev/eas/ai/mcp/. Restart
+opencode after a sync.

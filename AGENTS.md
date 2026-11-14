@@ -102,3 +102,7 @@ Every repo keeps a `JOURNAL.md` — if it's missing, the first change in that re
 # Invocation contract
 
 Expo/RN work: `expo-overview` loads before any other expo skill. Library/API docs: Context7 lookup ("use context7") before internal recall; unfamiliar or version-sensitive behavior: docs first, then code. Internal recall is for stable facts already in the repo. Skills: match the catalog against the task before acting; a loaded skill that fires nothing gets named in the reply; a skipped skill is re-considered if the diff widens. No browser MCP is configured — E2E skills stay inert until one exists; say so instead of simulating them.
+
+# Search restraint
+
+Search only for current, external facts Context7 can't answer — never for stable repo knowledge. Order: Context7 → known-URL fetch → search. A URL pasted in a message is fetched, not guessed at.
