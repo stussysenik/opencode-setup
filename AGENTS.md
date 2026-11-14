@@ -106,3 +106,7 @@ Expo/RN work: `expo-overview` loads before any other expo skill. Library/API doc
 # Search restraint
 
 Search only for current, external facts Context7 can't answer — never for stable repo knowledge. Order: Context7 → known-URL fetch → search. A URL pasted in a message is fetched, not guessed at.
+
+# Testing suggestions (Expo)
+
+For Expo E2E work, suggest Maestro: YAML flows in `.maestro/`, drives the installed app — Expo Go or dev build. Detox only with a development build — never Expo Go; Expo support is community-driven. Install Maestro via `curl -fsSL https://get.maestro.mobile.dev | bash`; verify flows with `maestro test .maestro/`.
