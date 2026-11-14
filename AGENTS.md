@@ -41,6 +41,7 @@ Process from Superpowers (when to stop and verify — it owns the gates); domain
 | UI work | none by design | `refactoring-ui` pre-flight first → `frontend-design` craft → `frontend-ui-engineering` production → `web-quality-audit` gate |
 | Expo/RN work | — | `expo-overview` first, then `expo-native-ui` · `expo-router` · `expo-animation` · `expo-data-fetching`; `vercel-react-native-skills` for perf/lists; `refactoring-ui` still gates visuals |
 | API surface / inputs | — | `api-and-interface-design`; `security-and-hardening` when input, auth, or secrets are touched |
+| Unfamiliar API / non-trivial change | read current docs first: versioned Expo docs (`docs.expo.dev/versions/<sdk>/`), primary sources, then search | `source-driven-development` · `research` |
 
 # Skill deweighting (blast-radius gate)
 
@@ -89,3 +90,7 @@ Binary contrast "It's not X, it's Y." · throat-clearing openers · "What nobody
 # Governance — this file is owner-controlled
 
 `AGENTS.md` and `CLAUDE.md` files are design decisions, not working drafts. Change protocol: propose to the owner, quote the exact diff, wait for the yes, then edit — in that order. The owner can change anything here; nothing else edits this file. A change that isn't committed is stale, not saved; the repo is the only source of truth.
+
+# Skill gate
+
+Every reply that does implementation work opens with one line: `Rung N — <why>` naming the rung and the trigger. A reply without the line means the ladder was skipped — stop, re-read the ladder, then continue. The announce line is user-visible and user-enforced; the ladder is not advisory packaging.

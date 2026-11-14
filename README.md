@@ -32,3 +32,25 @@ separate on purpose and both are owner-controlled (see Governance below).
 
 Owner-controlled. Propose, quote the diff, wait for yes, edit, commit.
 Project `AGENTS.md` files outrank this one and hold repo deltas only.
+
+## Status — experimental (2026-11-14)
+
+The global-rules consolidation is an in-flight optimization, not a settled
+release: bases are git-owned, owner-gated, and every change is a commit you
+can revert. Treat device docs and the sync script as experimental surfaces —
+report drift, don't trust stale copies.
+
+## Devices
+
+- `devices/seniks-MacBook-Air.md` — verified facts for this machine.
+- `devices/pop-os.md` — unverified skeleton; fill in on the next pop-os session.
+- Per-device wiring lives in `~/.config/opencode/opencode.json` and symlinks,
+  never in this repo's history.
+
+## Skills catalog
+
+`scripts/sync-skills.sh` clones or updates the vendor libraries
+(addyosmani/agent-skills, mattpocock/skills) and links every stable skill
+into `~/.agents/skills`; `--claude` mirrors the catalog into `~/.claude/skills`
+without touching Claude-owned dirs. `git pull && ./scripts/sync-skills.sh` is
+the full update.
