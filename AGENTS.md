@@ -97,4 +97,4 @@ Every reply that does implementation work opens with one line: `Rung N — <why>
 
 # Journal gate
 
-Every reply that ships a repo change appends a dated `JOURNAL.md` entry in that repo before the delivery-gate verdict, and the verdict cites the entry. Read-only replies are exempt. Append-only: a changed mind is a new entry marking the old one superseded.
+Every repo keeps a `JOURNAL.md` — if it's missing, the first change in that repo creates it before the delivery-gate verdict. Every reply that ships a repo change appends a dated entry to it before the verdict, and the verdict cites the entry. Read-only replies are exempt. Append-only: a changed mind is a new entry marking the old one superseded.
