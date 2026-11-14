@@ -98,3 +98,7 @@ Every reply that does implementation work opens with one line: `Rung N — <why>
 # Journal gate
 
 Every repo keeps a `JOURNAL.md` — if it's missing, the first change in that repo creates it before the delivery-gate verdict. Every reply that ships a repo change appends a dated entry to it before the verdict, and the verdict cites the entry. Read-only replies are exempt. Append-only: a changed mind is a new entry marking the old one superseded.
+
+# Invocation contract
+
+Expo/RN work: `expo-overview` loads before any other expo skill. Library/API docs: Context7 lookup ("use context7") before internal recall; unfamiliar or version-sensitive behavior: docs first, then code. Internal recall is for stable facts already in the repo. Skills: match the catalog against the task before acting; a loaded skill that fires nothing gets named in the reply; a skipped skill is re-considered if the diff widens. No browser MCP is configured — E2E skills stay inert until one exists; say so instead of simulating them.
