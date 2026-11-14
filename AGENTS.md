@@ -110,3 +110,7 @@ Search only for current, external facts Context7 can't answer — never for stab
 # Testing suggestions (Expo)
 
 For Expo E2E work, suggest Maestro: YAML flows in `.maestro/`, drives the installed app — Expo Go or dev build. Detox only with a development build — never Expo Go; Expo support is community-driven. Install Maestro via `curl -fsSL https://get.maestro.mobile.dev | bash`; verify flows with `maestro test .maestro/`.
+
+# Database MCPs
+
+When a project uses Drizzle, Turso, Supabase, or Convex and the matching MCP is absent, propose adding it before other work — never install silently. Drizzle and Convex MCPs are project-local (stdio, project's own install); they go in the project's `opencode.json`. Turso and Supabase are hosted remotes; global is acceptable with the owner's yes. Config details: Context7 (`drizzle-kit mcp`, `convex@latest mcp start`, `https://mcp.turso.ai/mcp`, `https://mcp.supabase.com/mcp`).
