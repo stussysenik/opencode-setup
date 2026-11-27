@@ -15,3 +15,8 @@
 - Policy section added to README; `archive/` created with the convention. No
   rules changed. The opencode wiring question stays open by design; this
   machine still rides `~/.config/opencode/AGENTS.md` -> `~/.gemini/GEMINI.md`.
+
+## 2026-11-27 — portfolio README
+
+- Rewrote README.md as an engineering-portfolio showcase from the prior README, AGENTS.md, package.json and git history
+- Evidence: no captured images; rules repo with no visual surface, run commands kept verbatim
